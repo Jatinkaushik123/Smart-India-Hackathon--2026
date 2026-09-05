@@ -1,0 +1,1 @@
+"""API layer: HTTP routes and WebSocket feed for the backend."""

@@ -1,0 +1,1 @@
+"""MPLAD Fraud Detection backend package (SIH 2026 · SIH26102)."""
