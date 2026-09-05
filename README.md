@@ -17,15 +17,10 @@
 
 ## 📌 Problem Overview
 
-* **Problem Statement ID:** `[Enter SIH Problem Statement ID, e.g., SIH1234]`
-* **Problem Statement Title:** `[Enter exact Problem Statement Title]`
-* **Category:** Software / Hardware
-* **Organization / Ministry:** `[e.g., Ministry of Education / Ministry of Agriculture]`
-
-### The Challenge
-A brief 2 to 3-sentence summary explaining the pain point your project tackles and why existing approaches fall short.
-
----
+* **Problem Statement ID:** `SIH 26102`
+* **Problem Statement Title:** `Development of an AI-powered system to detect anomalies, fraud, and inefficiencies in MPLAD Scheme implementation regd.`
+* **Category:** Software 
+* **Organization / Ministry:** `Smart Automation`
 
 ## 💡 Proposed Solution
 
