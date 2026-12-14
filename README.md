@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/banner.svg" alt="MPLADS Watch banner" width="100%" />
+  <img src=".github/assets/banner.png" alt="MPLADS Watch banner" width="100%" />
 </div>
 
 <h1 align="center">MPLADS Watch</h1>
